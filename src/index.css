@@ -190,7 +190,7 @@ a { color: inherit; }
 
 .gold-line { width: calc(196 * var(--u)); margin: calc(42 * var(--u)) auto calc(32 * var(--u)); }
 .gallery { display: grid; gap: calc(26 * var(--u)); margin-top: calc(42 * var(--u)); padding: 0 calc(0 * var(--u)); }
-.gallery img { width: 100%; aspect-ratio: 312 / 478; object-fit: cover; border-radius: calc(10 * var(--u)); box-shadow: 0 6px 22px rgba(100, 14, 27, 0.12); }
+.gallery img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: calc(10 * var(--u)); box-shadow: 0 6px 22px rgba(100, 14, 27, 0.12); }
 
 /* Reception */
 .rc-lead { margin: calc(28 * var(--u)) auto 0; max-width: calc(250 * var(--u)); font-size: calc(14.5 * var(--u)); font-weight: 600; letter-spacing: 0.04em; line-height: 1.6; text-transform: uppercase; }
