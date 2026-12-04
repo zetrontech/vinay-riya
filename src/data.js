@@ -17,7 +17,7 @@ export const events = [
   { name: 'Wedding muharatam', time: '9:00 AM', day: 'Friday', date: 18, month: 'December', year: 2026 },
 ]
 
-export const gallery = ['/gallery/1.jpg', '/gallery/2.jpg']
+export const gallery = ['/gallery/1.jpg']
 
 export const reception = { time: '12:40 PM', day: 'Friday', date: 18, month: 'December', year: 2026 }
 

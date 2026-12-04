@@ -2,8 +2,7 @@
 export const ZETRON_INSTAGRAM = 'https://www.instagram.com/zetron.tech'
 
 export default function Credit() {
-  // Watermark is shown on Zetron domains only, hidden on *.vercel.app links.
-  if (typeof location !== 'undefined' && location.hostname.endsWith('.vercel.app')) return null
+  // Shown on every host, vercel.app included (user asked, 2026-12-04).
   return (
     <a className="zt-credit" href={ZETRON_INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Crafted by Zetron Tech on Instagram">
       <span>Crafted by</span>
