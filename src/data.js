@@ -1,6 +1,6 @@
 // All wording for the Vinay & Riya card lives here.
 
-export const couple = { groom: 'Vinay', bride: 'Riya' }
+export const couple = { groom: 'Vinay', bride: 'Riya', brideAlt: 'Komal' }
 
 export const ceremony = {
   title: 'Ceremony Info',

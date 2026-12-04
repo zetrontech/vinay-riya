@@ -32,6 +32,7 @@ function Opening({ onOpen }) {
           <span>{couple.groom}</span>
           <i>&amp;</i>
           <span>{couple.bride}</span>
+          <em className="alt-name">({couple.brideAlt})</em>
         </p>
         <div className="oc-rule" aria-hidden="true"><span>♛</span></div>
         <p className="oc-sub">Cordially invite you</p>
@@ -66,6 +67,7 @@ function Hero() {
             <span>{couple.groom}</span>
             <i>&amp;</i>
             <span>{couple.bride}</span>
+            <em className="alt-name">({couple.brideAlt})</em>
           </motion.h1>
         </div>
       </div>
@@ -117,6 +119,7 @@ export default function App() {
             <small>Groom</small>
             <div className="amp">&amp;</div>
             <h3>{couple.bride}</h3>
+            <p className="alt-name">({couple.brideAlt})</p>
             <small>Bride</small>
           </Reveal>
           {events.map((e) => (
