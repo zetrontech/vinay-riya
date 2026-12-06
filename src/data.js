@@ -12,9 +12,9 @@ export const ceremony = {
 }
 
 export const events = [
-  { name: 'Haldi', time: '5:00 PM', day: 'Saturday', date: 12, month: 'December', year: 2026 },
+  { name: 'Haldi', time: '5:00 PM', place: "At the Bride's Home", day: 'Saturday', date: 12, month: 'December', year: 2026 },
   { name: 'Sangeet', time: '7:00 PM', day: 'Thursday', date: 17, month: 'December', year: 2026 },
-  { name: 'Wedding muharatam', time: '9:00 AM', day: 'Friday', date: 18, month: 'December', year: 2026 },
+  { name: 'Wedding muharatam', time: '9:15 AM', day: 'Friday', date: 18, month: 'December', year: 2026 },
 ]
 
 export const gallery = ['/gallery/couple-hd.jpg']

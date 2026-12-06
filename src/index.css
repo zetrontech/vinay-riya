@@ -176,6 +176,7 @@ a { color: inherit; }
 
 .event { margin-top: calc(24 * var(--u)); }
 .ev-name { font-family: 'EB Garamond', serif; font-size: calc(23 * var(--u)); font-weight: 500; line-height: 1.2; color: var(--gold); }
+.ev-place { margin-top: calc(6 * var(--u)); font-family: 'EB Garamond', serif; font-style: italic; font-size: calc(15 * var(--u)); color: var(--maroon); opacity: 0.85; }
 .ev-time { margin-top: calc(12 * var(--u)); font-size: calc(11.5 * var(--u)); text-transform: uppercase; color: var(--gold); }
 
 .date-row { margin-top: calc(22 * var(--u)); }

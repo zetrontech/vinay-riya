@@ -126,6 +126,7 @@ export default function App() {
             <Reveal className="event" key={e.name}>
               <p className="ev-name">{e.name}</p>
               <p className="ev-time">At {e.time}</p>
+              {e.place && <p className="ev-place">{e.place}</p>}
               <DateRow {...e} />
             </Reveal>
           ))}
