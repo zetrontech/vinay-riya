@@ -13,7 +13,7 @@ export const ceremony = {
 
 export const events = [
   { name: 'Haldi', time: '5:00 PM', day: 'Saturday', date: 12, month: 'December', year: 2026 },
-  { name: 'Sangeet', time: '8:00 PM', day: 'Thursday', date: 17, month: 'December', year: 2026 },
+  { name: 'Sangeet', time: '7:00 PM', day: 'Thursday', date: 17, month: 'December', year: 2026 },
   { name: 'Wedding muharatam', time: '9:00 AM', day: 'Friday', date: 18, month: 'December', year: 2026 },
 ]
 
@@ -35,5 +35,8 @@ export const venue = {
   mapsUrl: 'https://maps.google.com/?cid=5052781033265385773',
   directionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=15.348221,75.1397641',
 }
+
+// Second link for guests invited to the reception only: same card, no Haldi/Sangeet/Muharatam.
+export const RECEPTION_ONLY = typeof location !== 'undefined' && /^\/reception\/?$/.test(location.pathname)
 
 export const closing = 'Your presence would be the greatest gift we could receive!'

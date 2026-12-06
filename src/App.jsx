@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { couple, ceremony, events, gallery, reception, venue, closing } from './data'
+import { couple, ceremony, events, gallery, reception, venue, closing, RECEPTION_ONLY } from './data'
 import Reveal from './components/Reveal'
 import Panel from './components/Panel'
 import DateRow from './components/DateRow'
@@ -122,7 +122,7 @@ export default function App() {
             <p className="alt-name">({couple.brideAlt})</p>
             <small>Bride</small>
           </Reveal>
-          {events.map((e) => (
+          {!RECEPTION_ONLY && events.map((e) => (
             <Reveal className="event" key={e.name}>
               <p className="ev-name">{e.name}</p>
               <p className="ev-time">At {e.time}</p>
