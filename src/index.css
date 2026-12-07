@@ -311,6 +311,33 @@ a { color: inherit; }
   opacity: 0.85;
 }
 
+/* Scroll hint */
+.scroll-hint {
+  position: fixed;
+  left: 50%;
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  z-index: 40;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  padding: 9px 20px 6px;
+  border-radius: 999px;
+  white-space: nowrap;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f6e3c9;
+  background: rgba(100, 14, 27, 0.9);
+  border: 1px solid rgba(240, 208, 138, 0.6);
+  box-shadow: 0 6px 18px rgba(75, 8, 18, 0.35);
+  transition: opacity 0.5s ease;
+}
+.scroll-hint svg { animation: nudge 1.3s ease-in-out infinite; }
+@keyframes nudge { 0%, 100% { transform: translateY(-2px); } 50% { transform: translateY(3px); } }
+.scroll-hint.gone { opacity: 0; pointer-events: none; }
+
 /* Music */
 .music-btn {
   position: fixed;
@@ -331,6 +358,6 @@ a { color: inherit; }
 .mb-slash { position: absolute; width: 26px; height: 2px; background: #fff; transform: rotate(-45deg); border-radius: 2px; }
 
 @media (prefers-reduced-motion: reduce) {
-  .h-bells, .oc-open, .music-btn.on svg, .cal-body .marked svg { animation: none; }
+  .h-bells, .oc-open, .music-btn.on svg, .cal-body .marked svg, .scroll-hint svg { animation: none; }
   .pn-castle, .pn-pavilion, .pn-roses { transform: none; }
 }

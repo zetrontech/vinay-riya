@@ -9,6 +9,7 @@ import Countdown from './components/Countdown'
 import Calendar from './components/Calendar'
 import Credit from './components/Credit'
 import { MusicButton, useMusic } from './components/Music'
+import AutoScroll from './components/AutoScroll'
 
 function Opening({ onOpen }) {
   return (
@@ -194,6 +195,7 @@ export default function App() {
       </main>
 
       {opened && <MusicButton music={music} />}
+      {opened && <AutoScroll />}
     </>
   )
 }
